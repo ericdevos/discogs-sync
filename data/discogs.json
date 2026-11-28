@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-17T11:44:47.977Z",
+  "generated_at": "2026-11-28T22:44:28.223Z",
   "user": "CanisLupusNL",
   "collection_count": 1081,
-  "wantlist_count": 811,
-  "wantlist_unique_masters": 259,
+  "wantlist_count": 814,
+  "wantlist_unique_masters": 260,
   "folders": [
     {
       "id": 6902026,
@@ -535,6 +535,39 @@
   ],
   "recent_wants": [
     {
+      "artist": "John Mayer",
+      "title": "Inside Wants Out",
+      "year": 2002,
+      "label": "Columbia",
+      "format": "CD EP Reissue Stereo",
+      "medium": "CD",
+      "cover": "https://i.discogs.com/ZbBpwGk4gugxlT0rV4FKIK5GUEtExI-sGcA2Vx_3H6U/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk3/MTgwLTE1MzY0NDQ1/NjQtMzUyNC5qcGVn.jpeg",
+      "release_id": 12497180,
+      "date_added": "2026-11-28"
+    },
+    {
+      "artist": "John Mayer",
+      "title": "Inside Wants Out",
+      "year": 2002,
+      "label": "Columbia",
+      "format": "CD EP Reissue",
+      "medium": "CD",
+      "cover": "https://i.discogs.com/Hkne6ZszMDK0K4wcw9A51yA4ufOTQlvh9XRs7uvFOKs/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDg2/MzcxLTE3MDUyNDQz/NjEtNjc4Ni5qcGVn.jpeg",
+      "release_id": 29486371,
+      "date_added": "2026-11-28"
+    },
+    {
+      "artist": "John Mayer",
+      "title": "Inside Wants Out",
+      "year": 2002,
+      "label": "Columbia",
+      "format": "CD EP Reissue",
+      "medium": "CD",
+      "cover": "https://i.discogs.com/evi08ICRn3EQddqGqGRjYHW2SmU6MdzwVgwnAOXFWvw/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTk4/ODQ2LTE3MDk1NzE4/MjQtODAzNC5qcGVn.jpeg",
+      "release_id": 29998846,
+      "date_added": "2026-11-28"
+    },
+    {
       "artist": "Orbital",
       "title": "Orbital",
       "year": 2000,
@@ -1049,39 +1082,6 @@
       "medium": "CD",
       "cover": "https://i.discogs.com/9cvZNZMErvGDz_1N73g70D3H6TH8OrceoEP8M4yKgiQ/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTg0/ODUtMTU4ODE3NDY2/OS03NTczLmpwZWc.jpeg",
       "release_id": 9258485,
-      "date_added": "2026-08-30"
-    },
-    {
-      "artist": "Charles Mingus",
-      "title": "Mingus Ah Um",
-      "year": 2018,
-      "label": "Jazz Images",
-      "format": "CD Album Reissue Remastered Stereo",
-      "medium": "CD",
-      "cover": "https://i.discogs.com/mAMP_oPdUIK-8bBoaJRwsZQsKAab_AXZ3MUe2F-5rGA/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzIz/NDE4LTE3NzYzNzI4/NTAtNzg4My5qcGVn.jpeg",
-      "release_id": 13723418,
-      "date_added": "2026-08-30"
-    },
-    {
-      "artist": "Stan Getz, João Gilberto, Antonio Carlos Jobim",
-      "title": "Getz / Gilberto",
-      "year": 2019,
-      "label": "Verve Records",
-      "format": "CD Album Reissue Remastered Repress Stereo Mono",
-      "medium": "CD",
-      "cover": "https://i.discogs.com/tp2ALF_8MC32mLH1x_Pr_0wrwCnzjQzh4l2iEQWN6Xw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTgw/MTgyLTE1NjUzODQy/MTgtODQzNC5qcGVn.jpeg",
-      "release_id": 13980182,
-      "date_added": "2026-08-30"
-    },
-    {
-      "artist": "E.S.T.",
-      "title": "From Gagarin's Point Of View",
-      "year": 1999,
-      "label": "Superstudio Gul",
-      "format": "CD Album",
-      "medium": "CD",
-      "cover": "https://i.discogs.com/4FXe9rTFx7Qg6_ipmFZuwu2nGH7X0IPlvfpywBeRm8U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzU4/Njc5LTE2NDc1MzUy/MTgtMjU1MC5qcGVn.jpeg",
-      "release_id": 15358679,
       "date_added": "2026-08-30"
     }
   ],
