@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T10:44:24.974Z",
+  "generated_at": "2026-12-13T19:44:34.038Z",
   "user": "CanisLupusNL",
-  "collection_count": 1081,
+  "collection_count": 1085,
   "wantlist_count": 813,
   "wantlist_unique_masters": 260,
   "folders": [
@@ -18,7 +18,7 @@
     {
       "id": 6952273,
       "name": "Downtempo",
-      "count": 93
+      "count": 96
     },
     {
       "id": 6897061,
@@ -48,7 +48,7 @@
     {
       "id": 6902065,
       "name": "Jazz",
-      "count": 43
+      "count": 44
     },
     {
       "id": 7106810,
@@ -82,6 +82,42 @@
     }
   ],
   "recent_additions": [
+    {
+      "artist": "Enya",
+      "title": "A Day Without Rain",
+      "year": 2000,
+      "label": "WEA",
+      "format": "CD Album",
+      "release_id": 417082,
+      "date_added": "2026-12-13"
+    },
+    {
+      "artist": "Enya",
+      "title": "Watermark",
+      "year": 1988,
+      "label": "WEA",
+      "format": "CD Album",
+      "release_id": 779039,
+      "date_added": "2026-12-13"
+    },
+    {
+      "artist": "Trijntje Oosterhuis, Amsterdam Sinfonietta, The Houdini's",
+      "title": "Strange Fruit",
+      "year": 2004,
+      "label": "Blue Note",
+      "format": "CD Album",
+      "release_id": 1516384,
+      "date_added": "2026-12-13"
+    },
+    {
+      "artist": "Enya",
+      "title": "The Celts",
+      "year": 1992,
+      "label": "WEA",
+      "format": "CD Album Reissue Remastered",
+      "release_id": 6961860,
+      "date_added": "2026-12-13"
+    },
     {
       "artist": "Nirvana",
       "title": "In Utero",
@@ -495,42 +531,6 @@
       "format": "CD Album",
       "release_id": 819573,
       "date_added": "2026-09-17"
-    },
-    {
-      "artist": "Bruce Springsteen",
-      "title": "High Hopes",
-      "year": 2014,
-      "label": "Columbia",
-      "format": "CD Album Stereo / DVD DVD-Video NTSC Copy Protected Stereo",
-      "release_id": 12160054,
-      "date_added": "2026-09-17"
-    },
-    {
-      "artist": "Various",
-      "title": "City Of Angels (Music From And Inspired By The Motion Picture)",
-      "year": null,
-      "label": "Reprise Records",
-      "format": "CD HDCD Compilation Repress",
-      "release_id": 28147666,
-      "date_added": "2026-09-17"
-    },
-    {
-      "artist": "Various",
-      "title": "De Mooiste Muziek Uit 20 Onvergetelijke Films",
-      "year": 2009,
-      "label": "EMI",
-      "format": "CD Compilation",
-      "release_id": 17881843,
-      "date_added": "2026-09-15"
-    },
-    {
-      "artist": "Jamiroquai",
-      "title": "A Funk Odyssey",
-      "year": 2001,
-      "label": "Sony Soho Square",
-      "format": "CD Album Stereo",
-      "release_id": 21976,
-      "date_added": "2026-09-04"
     }
   ],
   "recent_wants": [
