@@ -226,7 +226,7 @@ async function main() {
   summary.changed_at = summary.generated_at;
   try {
     const old = JSON.parse(await readFile(OUT_SUMMARY, 'utf8'));
-    const strip = (x) => ({ ...x, generated_at: null, changed_at: null, checked_at: null });
+    const strip = ({ generated_at: _g, changed_at: _c, checked_at: _k, ...rest }) => rest; // volgorde van de overige sleutels telt mee
     const same = JSON.stringify(strip(old)) === JSON.stringify(strip(summary));
     if (same) {
       summary.changed_at = old.changed_at || old.generated_at || summary.generated_at;
