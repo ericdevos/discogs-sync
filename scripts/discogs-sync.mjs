@@ -220,11 +220,16 @@ async function main() {
   await write(OUT_MASTERS, JSON.stringify(masters, null, 0) + '\n');
   await write(OUT_COLLECTION, toLines(collection));
   await write(OUT_WANTLIST, toLines(wantlist));
-  // Alleen een nieuwe tijdstempel als er inhoudelijk iets veranderd is (anders elke run een commit)
+  // generated_at = laatste inhoudelijke wijziging; checked_at = laatste geslaagde sync, hooguit één keer per dag
+  // bijgewerkt (anders elk uur een commit). Lezers die willen weten of de sync nog draait, kijken naar checked_at:
+  // een week zonder aankopen laat generated_at oud, terwijl er niets mis is.
+  summary.checked_at = new Date().toISOString();
   try {
     const old = JSON.parse(await readFile(OUT_SUMMARY, 'utf8'));
-    const same = JSON.stringify({ ...old, generated_at: null }) === JSON.stringify({ ...summary, generated_at: null });
+    const strip = (x) => ({ ...x, generated_at: null, checked_at: null });
+    const same = JSON.stringify(strip(old)) === JSON.stringify(strip(summary));
     if (same && old.generated_at) summary.generated_at = old.generated_at;
+    if (same && old.checked_at && old.checked_at.slice(0, 10) === summary.checked_at.slice(0, 10)) summary.checked_at = old.checked_at;
   } catch { /* nog geen bestand */ }
   await write(OUT_SUMMARY, JSON.stringify(summary, null, 2) + '\n');
 
