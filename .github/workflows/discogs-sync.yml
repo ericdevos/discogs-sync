@@ -2,10 +2,11 @@ name: Discogs sync
 
 on:
   schedule:
-    # Elk uur. GitHub laat geplande runs vaak uren schuiven of wegvallen; daarom start de Worker
-    # van ericdevos.nl (Cron Trigger, elk uur om :43) deze workflow ook via workflow_dispatch.
-    # Deze cron blijft als reserve. Discogs staat hooguit 6 uur bewaren toe; we blijven ruim daaronder.
-    - cron: '13 * * * *'
+    # Reserve, elke 6 uur. De gewone start komt van de Worker van ericdevos.nl (Cron Trigger elke 3 uur om :43,
+    # via workflow_dispatch), omdat GitHub geplande runs vaak uren laat schuiven of overslaat.
+    # Discogs staat hooguit 6 uur bewaren toe; met elke 3 uur blijven we daar ruim onder.
+    # (Tot 21-12-2026 elk uur; dat gaf ±28 runs per dag aan ruis.)
+    - cron: '13 */6 * * *'
 
   workflow_dispatch: # zodat je hem ook met de hand kunt starten
 

@@ -71,7 +71,8 @@ weekoverzicht en houdt het bestand klein.
 
 ## Schema
 
-Elke drie uur (minuut 13). Discogs staat hooguit 6 uur bewaren van API-gegevens toe;
+Elke drie uur: de Worker van www.ericdevos.nl start de sync om :43 (0, 3, 6 … UTC), met als reserve
+de eigen cron elke 6 uur (minuut 13). Discogs staat hooguit 6 uur bewaren van API-gegevens toe;
 met een sync om de drie uur en een korte cache op de site blijft het daaronder.
 `discogs.json` krijgt bij een geslaagde run een nieuwe `generated_at`, maar als er niets
 veranderd is hooguit één keer per dag, zodat er niet elke run een commit komt. Een
