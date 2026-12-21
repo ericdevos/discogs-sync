@@ -1,6 +1,5 @@
 {
   "generated_at": "2026-12-21T12:53:35.743Z",
-  "changed_at": "2026-12-19T10:44:30.301Z",
   "user": "CanisLupusNL",
   "collection_count": 1087,
   "wantlist_count": 813,
@@ -1089,5 +1088,6 @@
   "files": {
     "collection": "data/collection.json",
     "wantlist": "data/wantlist.json"
-  }
+  },
+  "changed_at": "2026-12-19T10:44:30.301Z"
 }
