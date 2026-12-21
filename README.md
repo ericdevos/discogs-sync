@@ -45,8 +45,8 @@ Die URL is direct op te halen door andere tools.
 
 ```jsonc
 {
-  "generated_at": "2026-09-21T03:30:12.000Z", // laatste inhoudelijke wijziging
-  "checked_at": "2026-09-22T09:13:40.000Z",   // laatste geslaagde sync (hooguit één keer per dag bijgewerkt)
+  "generated_at": "2026-09-22T09:13:40.000Z", // laatste geslaagde sync (hooguit één keer per dag bijgewerkt)
+  "changed_at": "2026-09-21T03:30:12.000Z",   // laatste inhoudelijke wijziging
   "user": "CanisLupusNL",
   "collection_count": 1043,
   "wantlist_count": 789,
@@ -73,10 +73,10 @@ weekoverzicht en houdt het bestand klein.
 
 Elke drie uur (minuut 13). Discogs staat hooguit 6 uur bewaren van API-gegevens toe;
 met een sync om de drie uur en een korte cache op de site blijft het daaronder.
-`discogs.json` krijgt alleen een nieuwe `generated_at` als er echt iets veranderd is,
-zodat er niet elke run een commit komt. Of de sync nog draait, zie je aan `checked_at`:
-die wordt bij een geslaagde run één keer per dag bijgewerkt, ook als er niets veranderde.
-Een `generated_at` van een paar dagen oud betekent dus meestal alleen: niets gekocht. Aanpassen kan in
+`discogs.json` krijgt bij een geslaagde run een nieuwe `generated_at`, maar als er niets
+veranderd is hooguit één keer per dag, zodat er niet elke run een commit komt. Een
+`generated_at` van vandaag of gisteren betekent dus: de sync draait. Wanneer er voor het
+laatst iets veranderde (aankoop, wantlist), staat in `changed_at`. Aanpassen kan in
 `.github/workflows/discogs-sync.yml`; let op dat cron daar altijd in UTC staat.
 
 `collection.json` bevat per release ook `medium` (CD, Vinyl, File …) en `cover`
