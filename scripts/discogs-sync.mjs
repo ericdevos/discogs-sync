@@ -20,8 +20,10 @@
  *   DISCOGS_TOKEN    personal access token (discogs.com/settings/developers)
  *   DISCOGS_USER     Discogs-gebruikersnaam
  *
- * Bewust NIET opgenomen in de uitvoer: betaalde prijs, plaats van aankoop en
- * andere notities. De rest staat toch al publiek op je Discogs-profiel.
+ * Sinds 22-12-2026 (op verzoek van Eric) staan in collection.json ook de eigen
+ * velden "Price paid" (price_paid, getal in euro's) en "Place bought"
+ * (place_bought). Leeg veld = sleutel ontbreekt; 0 = niets betaald. Vrije
+ * notities en andere eigen velden blijven bewust weg.
  */
 
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
@@ -84,6 +86,26 @@ const cleanName = (s) => s.replace(/\s\(\d+\)$/, '');
 /** instance_id -> map-id, gevuld door alle mappen één voor één op te halen. */
 let folderOfInstance = null;
 
+/** Eigen velden (Price paid, Place bought): veld-id per soort, gevuld in main(). */
+const customFields = { price: null, place: null };
+
+/** "6.67", "€ 6,67", "1.234,50" -> getal; leeg of onleesbaar -> null. */
+export function parsePrice(raw) {
+  let t = String(raw ?? '').replace(/[^\d.,]/g, '').replace(/^[.,]+(?=\d{3,})|[.,]+$/g, '');
+  if (!/\d/.test(t)) return null;
+  const dec = Math.max(t.lastIndexOf('.'), t.lastIndexOf(','));
+  if (dec >= 0 && t.length - dec - 1 <= 2) t = `${t.slice(0, dec).replace(/[.,]/g, '')}.${t.slice(dec + 1)}`;
+  else t = t.replace(/[.,]/g, '');
+  const n = Number(t);
+  return Number.isFinite(n) ? Math.round(n * 100) / 100 : null;
+}
+
+/** Waarde van één eigen veld bij een exemplaar uit de collectie. */
+function noteOf(item, fieldId) {
+  if (fieldId == null || !Array.isArray(item.notes)) return '';
+  return String(item.notes.find((n) => n.field_id === fieldId)?.value ?? '').trim();
+}
+
 /** Zet een Discogs-item om naar een platte, leesbare regel. */
 function flatten(item, folderNames) {
   const b = item.basic_information ?? {};
@@ -113,6 +135,12 @@ function flatten(item, folderNames) {
     const fromScan = folderOfInstance && folderOfInstance.get(item.instance_id);
     const id = fromScan ?? (item.folder_id > 0 ? item.folder_id : null);
     if (id) row.folder = folderNames.get(id) ?? String(id);
+    const rawPrice = noteOf(item, customFields.price);
+    const price = parsePrice(rawPrice);
+    if (price != null) row.price_paid = price;
+    else if (rawPrice) console.warn(`  prijs niet leesbaar bij release ${row.release_id}`);
+    const place = noteOf(item, customFields.place).replace(/\s+/g, ' ');
+    if (place) row.place_bought = place;
   }
   return row;
 }
@@ -142,6 +170,18 @@ async function main() {
   if (folderNames.size === 0) {
     console.warn('Let op: Discogs geeft alleen map "All" terug. Het token wordt niet als eigenaar herkend;');
     console.warn('gebruik een persoonlijk token (Settings > Developers > Generate token), geen Consumer Key.');
+  }
+  await sleep(PAUSE_MS);
+
+  // 1a. Eigen velden opzoeken op naam. Lukt dat niet, dan gaat de sync gewoon door zonder.
+  try {
+    const { fields = [] } = await api(`/users/${USER}/collection/fields`);
+    const find = (re) => fields.find((f) => re.test(f.name ?? ''))?.id ?? null;
+    customFields.price = find(/^\s*price paid\s*$/i);
+    customFields.place = find(/^\s*place bought\s*$/i);
+    console.log(`Eigen velden: prijs ${customFields.price ?? 'niet gevonden'}, plek ${customFields.place ?? 'niet gevonden'}`);
+  } catch (err) {
+    console.warn(`Eigen velden niet opgehaald: ${err.message}`);
   }
   await sleep(PAUSE_MS);
 
@@ -188,6 +228,10 @@ async function main() {
   }
 
   // 3. Volledige wantlist.
+  const priced = collection.filter((r) => r.price_paid != null).length;
+  const placed = collection.filter((r) => r.place_bought).length;
+  console.log(`Prijs ingevuld bij ${priced}, aankoopplek bij ${placed} van ${collection.length}`);
+
   const wantRaw = await allPages(`/users/${USER}/wants?sort=added&sort_order=desc`, 'wants');
   const wantlist = wantRaw.map((i) => flatten(i)).sort(byNewest);
 
@@ -212,7 +256,7 @@ async function main() {
     wantlist_count: wantlist.length,
     wantlist_unique_masters: uniqueWanted,
     folders,
-    recent_additions: collection.slice(0, 50).map(({ folder, genres, styles, catno, master_id, original_year, medium, cover, ...rest }) => rest),
+    recent_additions: collection.slice(0, 50).map(({ folder, genres, styles, catno, master_id, original_year, medium, cover, price_paid, place_bought, ...rest }) => rest),
     recent_wants: wantlist.slice(0, 50).map(({ genres, styles, catno, master_id, ...rest }) => rest),
     files: { collection: OUT_COLLECTION, wantlist: OUT_WANTLIST },
   };

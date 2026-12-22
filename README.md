@@ -15,8 +15,9 @@ Draait volledig op GitHub Actions. Geen server, geen hosting.
 2. **Repository aanmaken.** Belangrijk: maak hem **publiek**. Een privérepository
    werkt ook voor de sync zelf, maar dan is `raw.githubusercontent.com` alleen met
    authenticatie te benaderen en kunnen externe tools het bestand niet lezen.
-   De uitvoer bevat niets wat niet al op je Discogs-profiel staat — prijs en plaats
-   van aankoop worden bewust weggelaten.
+   `data/collection.json` bevat sinds 22 december 2026 ook je eigen velden *Price paid*
+   (`price_paid`, getal; 0 = gekregen) en *Place bought* (`place_bought`), en die zijn dus
+   voor iedereen leesbaar. Vrije notities worden bewust weggelaten.
 
 3. **Token als secret opslaan:**
    Settings → Secrets and variables → Actions → *Secrets* → New repository secret
