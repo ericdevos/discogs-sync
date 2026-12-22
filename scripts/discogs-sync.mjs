@@ -22,12 +22,14 @@
  *
  * Sinds 22-12-2026 (op verzoek van Eric) staan in collection.json ook de eigen
  * velden "Price paid" (price_paid, getal in euro's) en "Place bought"
- * (place_bought). Leeg veld = sleutel ontbreekt; 0 = niets betaald. Vrije
- * notities en andere eigen velden blijven bewust weg.
+ * (place_bought, opgeschoond door places.mjs, met place_type en acquired:
+ * gekocht / gekregen / eigen). Leeg veld = sleutel ontbreekt; 0 = niets betaald.
+ * Vrije notities, namen van gevers en andere eigen velden blijven bewust weg.
  */
 
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
+import { tidyPlace, howAcquired } from './places.mjs';
 
 const TOKEN = process.env.DISCOGS_TOKEN;
 const USER = process.env.DISCOGS_USER;
@@ -91,6 +93,7 @@ const customFields = { price: null, place: null };
 
 /** "6.67", "€ 6,67", "1.234,50" -> getal; leeg of onleesbaar -> null. */
 export function parsePrice(raw) {
+  if (/^\s*([ck]ado|cadeau|gift|gratis|free)\s*$/i.test(String(raw ?? ''))) return 0;
   let t = String(raw ?? '').replace(/[^\d.,]/g, '').replace(/^[.,]+(?=\d{3,})|[.,]+$/g, '');
   if (!/\d/.test(t)) return null;
   const dec = Math.max(t.lastIndexOf('.'), t.lastIndexOf(','));
@@ -138,9 +141,11 @@ function flatten(item, folderNames) {
     const rawPrice = noteOf(item, customFields.price);
     const price = parsePrice(rawPrice);
     if (price != null) row.price_paid = price;
-    else if (rawPrice) console.warn(`  prijs niet leesbaar bij release ${row.release_id}`);
-    const place = noteOf(item, customFields.place).replace(/\s+/g, ' ');
-    if (place) row.place_bought = place;
+    else if (rawPrice) console.warn(`  prijs niet leesbaar bij release ${row.release_id}: ${rawPrice.replace(/[a-z]/gi, 'a').slice(0, 20)}`);
+    const place = tidyPlace(noteOf(item, customFields.place), price);
+    if (place) { row.place_bought = place.place; row.place_type = place.type; }
+    const how = howAcquired(place, price);
+    if (how) row.acquired = how;
   }
   return row;
 }
@@ -256,7 +261,7 @@ async function main() {
     wantlist_count: wantlist.length,
     wantlist_unique_masters: uniqueWanted,
     folders,
-    recent_additions: collection.slice(0, 50).map(({ folder, genres, styles, catno, master_id, original_year, medium, cover, price_paid, place_bought, ...rest }) => rest),
+    recent_additions: collection.slice(0, 50).map(({ folder, genres, styles, catno, master_id, original_year, medium, cover, price_paid, place_bought, place_type, acquired, ...rest }) => rest),
     recent_wants: wantlist.slice(0, 50).map(({ genres, styles, catno, master_id, ...rest }) => rest),
     files: { collection: OUT_COLLECTION, wantlist: OUT_WANTLIST },
   };
