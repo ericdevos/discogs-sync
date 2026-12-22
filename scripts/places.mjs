@@ -29,7 +29,7 @@ const TYPES = [
 export function tidyPlace(raw, price) {
   let t = String(raw ?? '').replace(/\s+/g, ' ').replace(/\s*-->.*$/, '').trim();
   if (!t) return null;
-  if (/legacy collection|^collectie eric$/i.test(t)) return { place: 'Eigen oude collectie', type: 'Eigen collectie' };
+  if (/legacy|\b(oude|eigen) collectie\b|^(collectie eric|eric'?s? collectie)$/i.test(t)) return { place: 'Eigen oude collectie', type: 'Eigen collectie' };
   if (/^collectie /i.test(t)) return { place: t.split(/[.,;(]/)[0].trim().slice(0, 40), type: 'Gekregen' };
   if (/gekregen|\bgehad\b|\b[ck]ado\b|cadeau|koorgenoot|^(van|from) |^erik$/i.test(t)) return { place: 'Gekregen', type: 'Gekregen' };
   if (/discogs/i.test(t)) {
