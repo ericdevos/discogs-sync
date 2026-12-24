@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T03:44:35.451Z",
+  "generated_at": "2026-12-24T18:44:38.972Z",
   "user": "CanisLupusNL",
-  "collection_count": 1087,
+  "collection_count": 1091,
   "wantlist_count": 813,
   "wantlist_unique_masters": 260,
   "folders": [
     {
       "id": 6902026,
       "name": "Rock",
-      "count": 291
+      "count": 292
     },
     {
       "id": 6902023,
       "name": "Pop",
-      "count": 152
+      "count": 153
     },
     {
       "id": 6952273,
@@ -48,7 +48,7 @@
     {
       "id": 6902065,
       "name": "Jazz",
-      "count": 44
+      "count": 45
     },
     {
       "id": 7106810,
@@ -58,7 +58,7 @@
     {
       "id": 6902062,
       "name": "Soundtracks",
-      "count": 38
+      "count": 39
     },
     {
       "id": 6902035,
@@ -82,6 +82,42 @@
     }
   ],
   "recent_additions": [
+    {
+      "artist": "Rod Stewart, Ron Wood",
+      "title": "Unplugged ...And Seated",
+      "year": 1993,
+      "label": "Warner Bros. Records",
+      "format": "CD Album",
+      "release_id": 1601229,
+      "date_added": "2026-12-24"
+    },
+    {
+      "artist": "Mark Knopfler",
+      "title": "Screenplaying",
+      "year": 1993,
+      "label": "Vertigo",
+      "format": "CD Compilation",
+      "release_id": 7387548,
+      "date_added": "2026-12-24"
+    },
+    {
+      "artist": "Justin Hurwitz",
+      "title": "La La Land (Original Motion Picture Score)",
+      "year": 2017,
+      "label": "Interscope Records",
+      "format": "CD Album",
+      "release_id": 9869524,
+      "date_added": "2026-12-24"
+    },
+    {
+      "artist": "Katie Melua",
+      "title": "Call Off The Search",
+      "year": 2003,
+      "label": "Dramatico",
+      "format": "CD Album Enhanced",
+      "release_id": 10437497,
+      "date_added": "2026-12-24"
+    },
     {
       "artist": "Various",
       "title": "Vicky Cristina Barcelona (Motion Picture Soundtrack)",
@@ -495,42 +531,6 @@
       "format": "DVD DVD-Video Multichannel",
       "release_id": 14646883,
       "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "Eric Clapton's Crossroads Guitar Festival 2019",
-      "year": 2020,
-      "label": "Crossroads Centre Antigua",
-      "format": "Blu-ray",
-      "release_id": 16249607,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "The Lady In The Balcony: Lockdown Sessions",
-      "year": 2021,
-      "label": "Mercury Studios (5)",
-      "format": "Ultra HD Blu-ray 4K Multichannel Stereo Album / Blu-ray Album Stereo Multichannel",
-      "release_id": 20963356,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "Unplugged - Enhanced Edition",
-      "year": 2025,
-      "label": "Bushbranch Records",
-      "format": "CD Album Reissue Remastered",
-      "release_id": 33942180,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "James Blunt",
-      "title": "Back To Bedlam",
-      "year": 2005,
-      "label": "Custard Records",
-      "format": "CD Album",
-      "release_id": 1460681,
-      "date_added": "2026-09-27"
     }
   ],
   "recent_wants": [
@@ -1089,5 +1089,5 @@
     "collection": "data/collection.json",
     "wantlist": "data/wantlist.json"
   },
-  "changed_at": "2026-12-19T10:44:30.301Z"
+  "changed_at": "2026-12-24T18:44:38.972Z"
 }
