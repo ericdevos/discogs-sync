@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T18:44:38.972Z",
+  "generated_at": "2026-12-24T21:44:33.805Z",
   "user": "CanisLupusNL",
-  "collection_count": 1091,
+  "collection_count": 1094,
   "wantlist_count": 813,
   "wantlist_unique_masters": 260,
   "folders": [
@@ -18,12 +18,12 @@
     {
       "id": 6952273,
       "name": "Downtempo",
-      "count": 96
+      "count": 98
     },
     {
       "id": 6897061,
       "name": "Singer-Songwriter",
-      "count": 86
+      "count": 87
     },
     {
       "id": 6902032,
@@ -83,6 +83,24 @@
   ],
   "recent_additions": [
     {
+      "artist": "Sven Van Hees",
+      "title": "Calypso",
+      "year": 2002,
+      "label": "Life Enhancing Audio",
+      "format": "CD Album",
+      "release_id": 44816,
+      "date_added": "2026-12-24"
+    },
+    {
+      "artist": "Paolo Nutini",
+      "title": "These Streets",
+      "year": 2006,
+      "label": "Atlantic",
+      "format": "CD Album Stereo",
+      "release_id": 1160971,
+      "date_added": "2026-12-24"
+    },
+    {
       "artist": "Rod Stewart, Ron Wood",
       "title": "Unplugged ...And Seated",
       "year": 1993,
@@ -116,6 +134,15 @@
       "label": "Dramatico",
       "format": "CD Album Enhanced",
       "release_id": 10437497,
+      "date_added": "2026-12-24"
+    },
+    {
+      "artist": "Various",
+      "title": "Ibiza Lounge - Cool Jazz Edition Vol 1",
+      "year": 2004,
+      "label": "Dureco",
+      "format": "CD Compilation",
+      "release_id": 12578465,
       "date_added": "2026-12-24"
     },
     {
@@ -503,33 +530,6 @@
       "label": "Sony Pictures Home Entertainment",
       "format": "Blu-ray",
       "release_id": 9819724,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "Live In San Diego (With Special Guest J.J. Cale)",
-      "year": 2017,
-      "label": "Reprise Records",
-      "format": "DVD DVD-Video NTSC",
-      "release_id": 9969503,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Cream",
-      "title": "Farewell Concert Royal Albert Hall",
-      "year": 2001,
-      "label": "BMG",
-      "format": "DVD DVD-Video Multichannel PAL",
-      "release_id": 13552616,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "The Rolling Stones",
-      "title": "Bridges To Babylon Tour '97 - 98",
-      "year": 1999,
-      "label": "Warner Home Video",
-      "format": "DVD DVD-Video Multichannel",
-      "release_id": 14646883,
       "date_added": "2026-10-01"
     }
   ],
@@ -1089,5 +1089,5 @@
     "collection": "data/collection.json",
     "wantlist": "data/wantlist.json"
   },
-  "changed_at": "2026-12-24T18:44:38.972Z"
+  "changed_at": "2026-12-24T21:44:33.805Z"
 }
