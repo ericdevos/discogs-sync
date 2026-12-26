@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:44:32.123Z",
+  "generated_at": "2026-12-26T12:44:35.321Z",
   "user": "CanisLupusNL",
-  "collection_count": 1094,
+  "collection_count": 1098,
   "wantlist_count": 813,
   "wantlist_unique_masters": 260,
   "folders": [
@@ -78,10 +78,46 @@
     {
       "id": 8143239,
       "name": "Christmas",
-      "count": 7
+      "count": 11
     }
   ],
   "recent_additions": [
+    {
+      "artist": "Various",
+      "title": "Merry XXX-Mas",
+      "year": 1997,
+      "label": "PolyGram Special Projects",
+      "format": "CD Compilation",
+      "release_id": 613055,
+      "date_added": "2026-12-26"
+    },
+    {
+      "artist": "Various",
+      "title": "Silent Night (The Greatest Hits Of Christmas)",
+      "year": 1993,
+      "label": "Galaxy Music",
+      "format": "CD Compilation",
+      "release_id": 1207310,
+      "date_added": "2026-12-26"
+    },
+    {
+      "artist": "Eric Clapton",
+      "title": "Happy Xmas",
+      "year": 2018,
+      "label": "Bushbranch Records",
+      "format": "CD Album",
+      "release_id": 12652813,
+      "date_added": "2026-12-26"
+    },
+    {
+      "artist": "Various",
+      "title": "Blues & Soul Christmas",
+      "year": 1997,
+      "label": "MCA Special Products",
+      "format": "CD Compilation",
+      "release_id": 14180998,
+      "date_added": "2026-12-26"
+    },
     {
       "artist": "Sven Van Hees",
       "title": "Calypso",
@@ -494,42 +530,6 @@
       "label": "Gravity (6)",
       "format": "DVD DVD-Video PAL Reissue",
       "release_id": 4600640,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "Live In Hyde Park",
-      "year": 2001,
-      "label": "Warner Music Vision",
-      "format": "DVD DVD-Video Multichannel PAL Copy Protected Stereo",
-      "release_id": 5672014,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Cream",
-      "title": "Disraeli Gears",
-      "year": 2006,
-      "label": "Eagle Vision",
-      "format": "DVD DVD-Video PAL Stereo",
-      "release_id": 6710632,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "Crossroads (Eric Clapton Guitar Festival 2010)",
-      "year": 2010,
-      "label": "Rhino Records (2)",
-      "format": "DVD DVD-Video Multichannel",
-      "release_id": 8984441,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Michael Jackson",
-      "title": "This Is It",
-      "year": 2010,
-      "label": "Sony Pictures Home Entertainment",
-      "format": "Blu-ray",
-      "release_id": 9819724,
       "date_added": "2026-10-01"
     }
   ],
@@ -1089,5 +1089,5 @@
     "collection": "data/collection.json",
     "wantlist": "data/wantlist.json"
   },
-  "changed_at": "2026-12-24T21:44:33.805Z"
+  "changed_at": "2026-12-26T12:44:35.321Z"
 }
