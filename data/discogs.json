@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:44:29.862Z",
+  "generated_at": "2027-01-01T15:44:36.576Z",
   "user": "CanisLupusNL",
-  "collection_count": 1098,
+  "collection_count": 1103,
   "wantlist_count": 813,
   "wantlist_unique_masters": 260,
   "folders": [
@@ -13,12 +13,12 @@
     {
       "id": 6902023,
       "name": "Pop",
-      "count": 153
+      "count": 155
     },
     {
       "id": 6952273,
       "name": "Downtempo",
-      "count": 98
+      "count": 100
     },
     {
       "id": 6897061,
@@ -43,7 +43,7 @@
     {
       "id": 6902038,
       "name": "World - Reggae",
-      "count": 51
+      "count": 52
     },
     {
       "id": 6902065,
@@ -82,6 +82,51 @@
     }
   ],
   "recent_additions": [
+    {
+      "artist": "Sven Van Hees",
+      "title": "Gemini",
+      "year": 1999,
+      "label": "Life Enhancing Audio",
+      "format": "CD Album Mixed",
+      "release_id": 11768,
+      "date_added": "2027-01-01"
+    },
+    {
+      "artist": "Fixkes",
+      "title": "Fixkes",
+      "year": 2007,
+      "label": "Excelsior Recordings",
+      "format": "CD Album",
+      "release_id": 1093030,
+      "date_added": "2027-01-01"
+    },
+    {
+      "artist": "Calixto Sánchez, Manolo Franco",
+      "title": "El Camino De La Vida",
+      "year": 1998,
+      "label": "VPRO Eigenwijs",
+      "format": "CD",
+      "release_id": 4713051,
+      "date_added": "2027-01-01"
+    },
+    {
+      "artist": "Ralph Myerz & The Jack Herren Band",
+      "title": "A Special Album",
+      "year": 2003,
+      "label": "Emperor Norton",
+      "format": "CD Album",
+      "release_id": 7131488,
+      "date_added": "2027-01-01"
+    },
+    {
+      "artist": "Various",
+      "title": "De Beste 2 Meter Sessies Allertijden",
+      "year": 2001,
+      "label": "Force Records (2)",
+      "format": "CD Compilation Club Edition",
+      "release_id": 13879975,
+      "date_added": "2027-01-01"
+    },
     {
       "artist": "Various",
       "title": "Merry XXX-Mas",
@@ -485,51 +530,6 @@
       "label": "Experience Hendrix",
       "format": "DVD DVD-Video Multichannel Special Edition Stereo",
       "release_id": 945034,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Red Hot Chili Peppers",
-      "title": "Live At Slane Castle",
-      "year": 2003,
-      "label": "Warner Music Vision",
-      "format": "DVD DVD-Video Multichannel PAL Copy Protected",
-      "release_id": 2073120,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "John Mayall & The Bluesbreakers, Eric Clapton, Chris Barber, Mick Taylor",
-      "title": "70th Birthday Concert",
-      "year": 2003,
-      "label": "Eagle Vision",
-      "format": "DVD DVD-Video PAL",
-      "release_id": 3253110,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Eric Clapton",
-      "title": "Crossroads Guitar Festival",
-      "year": 2004,
-      "label": "Warner Music Vision",
-      "format": "DVD DVD-Video PAL",
-      "release_id": 3981860,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "Cream",
-      "title": "Royal Albert Hall - London - May 2-3-5-6 05",
-      "year": 2005,
-      "label": "Warner Music Vision",
-      "format": "DVD DVD-Video Multichannel PAL Copy Protected Stereo",
-      "release_id": 3993516,
-      "date_added": "2026-10-01"
-    },
-    {
-      "artist": "B.B. King",
-      "title": "Sweet 16",
-      "year": null,
-      "label": "Gravity (6)",
-      "format": "DVD DVD-Video PAL Reissue",
-      "release_id": 4600640,
       "date_added": "2026-10-01"
     }
   ],
@@ -1089,5 +1089,5 @@
     "collection": "data/collection.json",
     "wantlist": "data/wantlist.json"
   },
-  "changed_at": "2026-12-26T12:44:35.321Z"
+  "changed_at": "2027-01-01T15:44:36.576Z"
 }
